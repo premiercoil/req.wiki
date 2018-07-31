@@ -5,3 +5,5 @@ A requirement is a plain description of some functionality or characteristic of 
 A project is considered fully complete when all requirements are fulfilled.
 
 Individual requirement fulfillment are recorded as [milestones](milestone).
+
+Each requirement must be [testable](test).
